@@ -1,0 +1,9 @@
+{
+  "name": "diff",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Claude Code Stop hook that shows a short git diff",
+  "scripts": {
+    "diff-stat": "node git-diff-stat.js"
+  }
+}
